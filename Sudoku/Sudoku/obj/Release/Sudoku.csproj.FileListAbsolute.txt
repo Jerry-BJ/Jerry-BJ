@@ -1,0 +1,10 @@
+E:\Jerry\Sudoku\Sudoku\bin\Release\Sudoku.exe.config
+E:\Jerry\Sudoku\Sudoku\bin\Release\Sudoku.exe
+E:\Jerry\Sudoku\Sudoku\bin\Release\Sudoku.pdb
+E:\Jerry\Sudoku\Sudoku\bin\Release\ComFun.dll
+E:\Jerry\Sudoku\Sudoku\obj\Release\Sudoku.csprojResolveAssemblyReference.cache
+E:\Jerry\Sudoku\Sudoku\obj\Release\Sudoku.MainForm.resources
+E:\Jerry\Sudoku\Sudoku\obj\Release\Sudoku.Properties.Resources.resources
+E:\Jerry\Sudoku\Sudoku\obj\Release\Sudoku.csproj.GenerateResource.Cache
+E:\Jerry\Sudoku\Sudoku\obj\Release\Sudoku.exe
+E:\Jerry\Sudoku\Sudoku\obj\Release\Sudoku.pdb
